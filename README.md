@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jaime%20Rojas&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Web%20%26%20Business%20Solutions&descAlignY=58&descSize=18" alt="banner"/>
+  <img src="./assets/banner.svg" alt="Jaime Rojas" width="100%"/>
 </p>
 
 <p align="center">
@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://portafolio-jaime.pages.dev/"><img src="https://img.shields.io/badge/Portafolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"/></a>
   <a href="https://github.com/jramsy01"><img src="https://img.shields.io/github/followers/jramsy01?label=Followers&style=for-the-badge&color=1e293b&logo=github" alt="Followers"/></a>
-  <img src="https://komarev.com/ghpvc/?username=jramsy01&style=for-the-badge&color=0ea5e9&label=Visitas" alt="Visitas"/>
 </p>
 
 ---
@@ -37,34 +36,34 @@
 
 ## 🚀 Proyectos destacados
 
-<p align="center">
-  <a href="https://github.com/jramsy01/Facturas-Pro"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jramsy01&repo=Facturas-Pro&theme=tokyonight&hide_border=true" alt="Facturas-Pro"/></a>
-  <a href="https://github.com/jramsy01/sistema-de-tickets"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jramsy01&repo=sistema-de-tickets&theme=tokyonight&hide_border=true" alt="sistema-de-tickets"/></a>
-  <a href="https://github.com/jramsy01/MA-B-Auditores"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jramsy01&repo=MA-B-Auditores&theme=tokyonight&hide_border=true" alt="MA-B-Auditores"/></a>
-  <a href="https://github.com/jramsy01/Alquilelo_Facil_Pty"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jramsy01&repo=Alquilelo_Facil_Pty&theme=tokyonight&hide_border=true" alt="Alquilelo_Facil_Pty"/></a>
-  <a href="https://github.com/jramsy01/PRAXYS_DEMON"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jramsy01&repo=PRAXYS_DEMON&theme=tokyonight&hide_border=true" alt="PRAXYS_DEMON"/></a>
-  <a href="https://github.com/jramsy01/UdelasCore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jramsy01&repo=UdelasCore&theme=tokyonight&hide_border=true" alt="UdelasCore"/></a>
-</p>
+| Proyecto | Descripción | Tecnología |
+|---|---|---|
+| 🛒 [buyonexpress](https://github.com/jramsy01/buyonexpress) | Tienda en línea para comprar lo que quieras | HTML · CSS |
+| 🤖 [SPIDY](https://github.com/jramsy01/SPIDY) | Proyecto en Python | Python |
+| 🧠 [inteligencia-artificial](https://github.com/jramsy01/inteligencia-artificial.html) | Página informativa sobre inteligencia artificial | HTML · CSS |
+| 🏦 [formv](https://github.com/jramsy01/formv) | Formulario para conciliación bancaria | HTML |
+| 👥 [grupo-10](https://github.com/jramsy01/grupo-10) | Proyecto en equipo de soluciones tecnológicas | JavaScript |
+| 🙋 [jaime-presentation](https://github.com/jramsy01/jaime-presentation) | Mi presentación personal | CSS |
 
 ---
 
 ## 📊 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jramsy01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jramsy01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Langs"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jramsy01&theme=tokyonight" alt="Perfil" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jramsy01&theme=tokyonight" alt="Lenguajes" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jramsy01&theme=tokyonight" alt="Stats" height="165"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jramsy01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jramsy01&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
-</p>
-
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer"/>
+  <img src="./assets/footer.svg" alt="footer" width="100%"/>
 </p>

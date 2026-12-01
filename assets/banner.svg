@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 0H854V160C760 195 650 145 540 165C430 185 330 200 220 175C130 155 60 160 0 180Z"/>
+  <text x="427" y="88" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="52" font-weight="700">Jaime Rojas
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/></text>
+  <text x="427" y="126" text-anchor="middle" fill="#bae6fd" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Software Developer | Web &amp; Business Solutions
+    <animate attributeName="opacity" from="0" to="1" dur="2s" fill="freeze"/></text>
+</svg>
